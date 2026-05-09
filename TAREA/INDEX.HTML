@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>ESTRUCTURA DE HTML5</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/STYLE.CSS"/>
+</head>
+<body>
+
+  <!-- NAVBAR / HEADER — Flexbox: logo izquierda, nav derecha -->
+  <header class="header">
+    <div class="logo">
+      <img src="IMAGEN/uf.png" alt="Explora las maravillas del pulgarcito.">
+      <span>EL SALVADOR/El Pulgarcito.</span>
+    </div>
+    <nav>
+      <ul class="nav-link">
+        <li><a href="MODULO1.HTML">PLAYAS</a></li>
+        <li><a href="MODULO2.HTML">VOLCANES</a></li>
+        <li><a href="MODULO3.HTML">BOSQUES</a></li>
+        <li><a href="MODULO4.HTML">LAGOS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO / BANNER — Flexbox: contenido centrado -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>El Pulgarcito de America.</h1>
+      <p>"Has llegado a un lugar donde el sol abraza, la gente sonríe y cada calle cuenta una historia. ¡Bienvenido/a!"</p>
+      <a href="#galeria" class="btn-hero">Comenzamos</a>
+    </div>
+  </section>
+
+  <!-- GALERÍA — CSS Grid -->
+  <section class="main-content" id="galeria">
+    <h2 class="seccion-titulo">BIENVENIDOS AL OCCIDENTE MAGICO.</h2>
+    <div class="container">
+
+      <!-- Tarjeta 1 -->
+      <div class="card" id="modulo1">
+        <img src="IMAGEN/coba.png" alt="Unas de las mejores playas">
+        <div class="card-content">
+          <h3>PLAYA COBANOS</h3>
+          <p>Arena dorada y aguas cristalinas ideales para el buceo.
+            <br>Tu puedes compartir en familia.
+            <br> 
+            <br>
+            <b>Disfruta pero cuida nuestro paraiso.</b>
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2 -->
+      <div class="card" id="Modulo2">
+        <img src="IMAGEN/volcan.png" alt="Visita nuestro titan de america.">
+        <div class="card-content">
+          <h3>VOLCAN DE IZALCO</h3>
+          <p>Conocido como: el “Faro del Pacífico”, con su cono oscuro y vegetación verde.
+          <br>
+            - Gigante de america<br>
+            - <br>
+            - El vigilante de El Salvador<br>
+            - El protector de la tierra magica "IZALCO"<br>
+           Leyendas, mitos y tradición te esperan.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 3 -->
+      <div class="card" id="Modulo3">
+        <img src="IMAGEN/cerro.png" alt="Cerro verde..">
+        <div class="card-content">
+          <h3>CERRO VERDE</h3>
+          <p>Un parque natural con vistas panorámicas de los volcanes vecinos.<br>
+            Si busca paz interior entonces, aqui esta la respuesta:<br>
+            - Aire 100% natural.<br>
+            - Sin tecnologia que te dañe o destruya vida.<br>
+            - El mejor de las medicinas del estres.<br>
+            - Ven y experimenta..
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 4 -->
+      <div class="card" id="modulo4">
+        <img src="IMAGEN/coa.png" alt="Belleza natural">
+        <div class="card-content">
+          <h3>LOGO DE COATEPEQUE (JOYA NATURAL)</h3>
+          <p>Un lago volcánico de color turquesa rodeado de montañas.<br>
+            y encontraras:
+            - Tradición<br>
+            - Inspiracion.<br>
+            - Lindos lugares.<br>
+            - Miradores<br>
+            - ¡y aun lo piensas....!
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 5 -->
+      <div class="card">
+        <img src="IMAGEN/comi.jpg" alt="Platillos">
+        <div class="card-content">
+          <h3>COMIDAS TIPICAS</h3>
+          <p>Eres un amante a los sabores magicos, entonces no debes visitarnos,
+           tenemos lo que buscas. 
+            <br>
+            - Pupusas<br>
+            - Atoles>br>
+            - Yuca<br>
+            - Sopas<br>
+            - y mucho mas te ofrece, nuestro artesanos del paladar.
+          </p>
+        </div>
+      </div>
+
+      <!-- Tarjeta 6 -->
+      <div class="card">
+        <img src="IMAGEN/arte.jpg" alt="Es magia en la manos">
+        <div class="card-content">
+          <h3>ARTESANIA</h3>
+          <p>Si no esta creado lo inventamos, somos innovadores/productores 
+            de arte, no imitamos sino vendemos con el corazon.
+            <br>
+            - Artesania en barro.<br>
+            - Artesania en madera.<br>
+            - Artesania en piedra.<br>
+            - Artesania con palmas.<br>
+            - Habilidad tenemos, ¿Que necesitas?
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INFORMACIÓN — Flexbox con flex-wrap -->
+  <section class="info-section">
+    <h2 class="seccion-titulo">¿Quieres conocernos?</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <span class="info-valor">LUGARES</span>
+        <span class="info-desc">Los más hermosos.</span>
+      </div>
+      <div class="info-card">
+        <span class="info-valor">TRADICIONES</span>
+        <span class="info-desc">Estilos de vida unicos de occidente de El Salvador.</span>
+      </div>
+      <div class="info-card">
+        <span class="info-valor">COMIDAS.</span>
+        <span class="info-desc">Conciente tu paladar.</span>
+      </div>
+      <div class="info-card">
+        <span class="info-valor">100%</span>
+        <span class="info-desc">Reservas naturales de paz.</span>
+      </div>
+      <div class="info-card">
+        <span class="info-valor">Pueblos magicos.</span>
+        <span class="info-desc">Sorprendete de lo que veras.</span>
+      </div>
+      <div class="info-card">
+        <span class="info-valor">Rura de las flores.</span>
+        <span class="info-desc">Estamos listo para atenderte.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMENTARIOS -->
+  <aside>
+    <div class="form-container">
+      <h2>Déjanos tu comentario 😇</h2>
+      <textarea id="comentario" placeholder="Escribe aquí tu opinión sobre la página..."></textarea>
+      <button onclick="enviarWhatsApp()">Enviar a WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- FOOTER — Flexbox -->
+  <footer>
+    <div class="footer-inner">
+      <p><i>Te animas a venir, te acompaño a todo lugar, somos Kodigo tu agencia de viaje..!!</i></p>
+      <div class="footer-links">
+        <a href="MODULO1.HTML">PLAYAS</a>
+        <a href="MODULO2.HTML">VOLCANES</a>
+        <a href="MODULO3.HTML">BOSQUES</a>
+        <a href="MODULO4.HTML">TRADICIONES</a>
+      </div>
+      <span>© Luisma2026</span>
+    </div>
+  </footer>
+
+  <script>
+    function enviarWhatsApp() {
+      const telefono = "50378265624";
+      const mensaje = document.getElementById("comentario").value;
+      if (mensaje.trim() === "") {
+        alert("Por favor, escribe un comentario antes de enviar.");
+        return;
+      }
+      const mensajeCodificado = encodeURIComponent("Hola, tengo un comentario sobre la web: " + mensaje);
+      const url = "https://wa.me/" + telefono + "?text=" + mensajeCodificado;
+      window.open(url, '_blank');
+    }
+  </script>
+
+</body>
+</html>
